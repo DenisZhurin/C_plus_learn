@@ -9,6 +9,11 @@
                 "-g",
                 "-std=c++17",
                 "${file}",
+                "-I${fileDirname}\\libmodbus",
+                "-I${fileDirname}\\libmodbus\\src",
+                "-I${fileDirname}\\libmodbus\\include",
+                "-lmodbus",
+                "-lws2_32",
                 "-o",
                 "${fileDirname}\\${fileBasenameNoExtension}.exe"
             ],
