@@ -1,0 +1,1091 @@
+{
+  "format": "modbusreader.project",
+  "version": 1,
+  "name": "PLC_20AI_1040DI_contiguous_0_124",
+  "connection": {
+    "transport": "tcp",
+    "port": "COM1",
+    "baudrate": "115200",
+    "parity": "None (N)",
+    "stopbits": "1",
+    "slave_id": 1,
+    "host": "127.0.0.1",
+    "tcp_port": 1502,
+    "timeout": 1000,
+    "poll_rate": 500,
+    "interframe_delay": 50,
+    "retry_count": 3,
+    "order_short": "AB",
+    "order_long": "ABCD",
+    "order_float": "ABCD"
+  },
+  "profile": {
+    "format": "modbusreader.profile",
+    "version": 2,
+    "name": "PLC_20AI_1040DI_contiguous_0_124",
+    "registers": [
+      {
+        "addr": 0,
+        "name": "AI_01_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_01_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 0. Уставки/флаги AI_01. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 1,
+        "name": "AI_01_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_01_VALUE",
+        "default": "20.5",
+        "comment": "Протокольные адреса 1..2. Значение AI_01, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 20.5."
+      },
+      {
+        "addr": 3,
+        "name": "AI_02_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_02_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 3. Уставки/флаги AI_02. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 4,
+        "name": "AI_02_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_02_VALUE",
+        "default": "21.5",
+        "comment": "Протокольные адреса 4..5. Значение AI_02, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 21.5."
+      },
+      {
+        "addr": 6,
+        "name": "AI_03_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_03_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 6. Уставки/флаги AI_03. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 7,
+        "name": "AI_03_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_03_VALUE",
+        "default": "22.5",
+        "comment": "Протокольные адреса 7..8. Значение AI_03, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 22.5."
+      },
+      {
+        "addr": 9,
+        "name": "AI_04_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_04_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 9. Уставки/флаги AI_04. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 10,
+        "name": "AI_04_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_04_VALUE",
+        "default": "23.5",
+        "comment": "Протокольные адреса 10..11. Значение AI_04, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 23.5."
+      },
+      {
+        "addr": 12,
+        "name": "AI_05_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_05_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 12. Уставки/флаги AI_05. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 13,
+        "name": "AI_05_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_05_VALUE",
+        "default": "24.5",
+        "comment": "Протокольные адреса 13..14. Значение AI_05, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 24.5."
+      },
+      {
+        "addr": 15,
+        "name": "AI_06_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_06_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 15. Уставки/флаги AI_06. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 16,
+        "name": "AI_06_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_06_VALUE",
+        "default": "25.5",
+        "comment": "Протокольные адреса 16..17. Значение AI_06, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 25.5."
+      },
+      {
+        "addr": 18,
+        "name": "AI_07_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_07_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 18. Уставки/флаги AI_07. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 19,
+        "name": "AI_07_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_07_VALUE",
+        "default": "26.5",
+        "comment": "Протокольные адреса 19..20. Значение AI_07, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 26.5."
+      },
+      {
+        "addr": 21,
+        "name": "AI_08_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_08_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 21. Уставки/флаги AI_08. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 22,
+        "name": "AI_08_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_08_VALUE",
+        "default": "27.5",
+        "comment": "Протокольные адреса 22..23. Значение AI_08, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 27.5."
+      },
+      {
+        "addr": 24,
+        "name": "AI_09_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_09_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 24. Уставки/флаги AI_09. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 25,
+        "name": "AI_09_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_09_VALUE",
+        "default": "28.5",
+        "comment": "Протокольные адреса 25..26. Значение AI_09, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 28.5."
+      },
+      {
+        "addr": 27,
+        "name": "AI_10_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_10_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 27. Уставки/флаги AI_10. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 28,
+        "name": "AI_10_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_10_VALUE",
+        "default": "29.5",
+        "comment": "Протокольные адреса 28..29. Значение AI_10, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 29.5."
+      },
+      {
+        "addr": 30,
+        "name": "AI_11_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_11_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 30. Уставки/флаги AI_11. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 31,
+        "name": "AI_11_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_11_VALUE",
+        "default": "30.5",
+        "comment": "Протокольные адреса 31..32. Значение AI_11, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 30.5."
+      },
+      {
+        "addr": 33,
+        "name": "AI_12_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_12_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 33. Уставки/флаги AI_12. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 34,
+        "name": "AI_12_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_12_VALUE",
+        "default": "31.5",
+        "comment": "Протокольные адреса 34..35. Значение AI_12, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 31.5."
+      },
+      {
+        "addr": 36,
+        "name": "AI_13_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_13_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 36. Уставки/флаги AI_13. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 37,
+        "name": "AI_13_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_13_VALUE",
+        "default": "32.5",
+        "comment": "Протокольные адреса 37..38. Значение AI_13, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 32.5."
+      },
+      {
+        "addr": 39,
+        "name": "AI_14_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_14_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 39. Уставки/флаги AI_14. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 40,
+        "name": "AI_14_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_14_VALUE",
+        "default": "33.5",
+        "comment": "Протокольные адреса 40..41. Значение AI_14, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 33.5."
+      },
+      {
+        "addr": 42,
+        "name": "AI_15_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_15_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 42. Уставки/флаги AI_15. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 43,
+        "name": "AI_15_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_15_VALUE",
+        "default": "34.5",
+        "comment": "Протокольные адреса 43..44. Значение AI_15, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 34.5."
+      },
+      {
+        "addr": 45,
+        "name": "AI_16_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_16_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 45. Уставки/флаги AI_16. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 46,
+        "name": "AI_16_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_16_VALUE",
+        "default": "35.5",
+        "comment": "Протокольные адреса 46..47. Значение AI_16, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 35.5."
+      },
+      {
+        "addr": 48,
+        "name": "AI_17_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_17_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 48. Уставки/флаги AI_17. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 49,
+        "name": "AI_17_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_17_VALUE",
+        "default": "36.5",
+        "comment": "Протокольные адреса 49..50. Значение AI_17, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 36.5."
+      },
+      {
+        "addr": 51,
+        "name": "AI_18_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_18_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 51. Уставки/флаги AI_18. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 52,
+        "name": "AI_18_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_18_VALUE",
+        "default": "37.5",
+        "comment": "Протокольные адреса 52..53. Значение AI_18, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 37.5."
+      },
+      {
+        "addr": 54,
+        "name": "AI_19_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_19_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 54. Уставки/флаги AI_19. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 55,
+        "name": "AI_19_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_19_VALUE",
+        "default": "38.5",
+        "comment": "Протокольные адреса 55..56. Значение AI_19, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 38.5."
+      },
+      {
+        "addr": 57,
+        "name": "AI_20_FLAGS",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "AI_20_FLAGS",
+        "default": "1",
+        "comment": "Протокольный адрес 57. Уставки/флаги AI_20. Биты: 15=BSIM; 14=LA; 13=LW; 12=LT; 11=HT; 10=HW; 9=HA; 8..4=резерв; 3=T; 2=W; 1=A; 0=N. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 58,
+        "name": "AI_20_VALUE",
+        "type": "FLOAT",
+        "length": 2,
+        "rw": "RW",
+        "name_en": "AI_20_VALUE",
+        "default": "39.5",
+        "comment": "Протокольные адреса 58..59. Значение AI_20, IEEE-754 binary32, ABCD: старшее слово первым. Начальное тестовое значение 39.5."
+      },
+      {
+        "addr": 60,
+        "name": "DI_WORD_01",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_01",
+        "default": "1",
+        "comment": "Протокольный адрес 60. Дискретные сигналы DI_0001..DI_0016. Бит 0 — DI_0001, бит 15 — DI_0016. Holding Register, чтение FC03. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 61,
+        "name": "DI_WORD_02",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_02",
+        "default": "2",
+        "comment": "Протокольный адрес 61. Дискретные сигналы DI_0017..DI_0032. Бит 0 — DI_0017, бит 15 — DI_0032. Holding Register, чтение FC03. Начальное тестовое слово 2."
+      },
+      {
+        "addr": 62,
+        "name": "DI_WORD_03",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_03",
+        "default": "4",
+        "comment": "Протокольный адрес 62. Дискретные сигналы DI_0033..DI_0048. Бит 0 — DI_0033, бит 15 — DI_0048. Holding Register, чтение FC03. Начальное тестовое слово 4."
+      },
+      {
+        "addr": 63,
+        "name": "DI_WORD_04",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_04",
+        "default": "8",
+        "comment": "Протокольный адрес 63. Дискретные сигналы DI_0049..DI_0064. Бит 0 — DI_0049, бит 15 — DI_0064. Holding Register, чтение FC03. Начальное тестовое слово 8."
+      },
+      {
+        "addr": 64,
+        "name": "DI_WORD_05",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_05",
+        "default": "16",
+        "comment": "Протокольный адрес 64. Дискретные сигналы DI_0065..DI_0080. Бит 0 — DI_0065, бит 15 — DI_0080. Holding Register, чтение FC03. Начальное тестовое слово 16."
+      },
+      {
+        "addr": 65,
+        "name": "DI_WORD_06",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_06",
+        "default": "32",
+        "comment": "Протокольный адрес 65. Дискретные сигналы DI_0081..DI_0096. Бит 0 — DI_0081, бит 15 — DI_0096. Holding Register, чтение FC03. Начальное тестовое слово 32."
+      },
+      {
+        "addr": 66,
+        "name": "DI_WORD_07",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_07",
+        "default": "64",
+        "comment": "Протокольный адрес 66. Дискретные сигналы DI_0097..DI_0112. Бит 0 — DI_0097, бит 15 — DI_0112. Holding Register, чтение FC03. Начальное тестовое слово 64."
+      },
+      {
+        "addr": 67,
+        "name": "DI_WORD_08",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_08",
+        "default": "128",
+        "comment": "Протокольный адрес 67. Дискретные сигналы DI_0113..DI_0128. Бит 0 — DI_0113, бит 15 — DI_0128. Holding Register, чтение FC03. Начальное тестовое слово 128."
+      },
+      {
+        "addr": 68,
+        "name": "DI_WORD_09",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_09",
+        "default": "256",
+        "comment": "Протокольный адрес 68. Дискретные сигналы DI_0129..DI_0144. Бит 0 — DI_0129, бит 15 — DI_0144. Holding Register, чтение FC03. Начальное тестовое слово 256."
+      },
+      {
+        "addr": 69,
+        "name": "DI_WORD_10",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_10",
+        "default": "512",
+        "comment": "Протокольный адрес 69. Дискретные сигналы DI_0145..DI_0160. Бит 0 — DI_0145, бит 15 — DI_0160. Holding Register, чтение FC03. Начальное тестовое слово 512."
+      },
+      {
+        "addr": 70,
+        "name": "DI_WORD_11",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_11",
+        "default": "1024",
+        "comment": "Протокольный адрес 70. Дискретные сигналы DI_0161..DI_0176. Бит 0 — DI_0161, бит 15 — DI_0176. Holding Register, чтение FC03. Начальное тестовое слово 1024."
+      },
+      {
+        "addr": 71,
+        "name": "DI_WORD_12",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_12",
+        "default": "2048",
+        "comment": "Протокольный адрес 71. Дискретные сигналы DI_0177..DI_0192. Бит 0 — DI_0177, бит 15 — DI_0192. Holding Register, чтение FC03. Начальное тестовое слово 2048."
+      },
+      {
+        "addr": 72,
+        "name": "DI_WORD_13",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_13",
+        "default": "4096",
+        "comment": "Протокольный адрес 72. Дискретные сигналы DI_0193..DI_0208. Бит 0 — DI_0193, бит 15 — DI_0208. Holding Register, чтение FC03. Начальное тестовое слово 4096."
+      },
+      {
+        "addr": 73,
+        "name": "DI_WORD_14",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_14",
+        "default": "8192",
+        "comment": "Протокольный адрес 73. Дискретные сигналы DI_0209..DI_0224. Бит 0 — DI_0209, бит 15 — DI_0224. Holding Register, чтение FC03. Начальное тестовое слово 8192."
+      },
+      {
+        "addr": 74,
+        "name": "DI_WORD_15",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_15",
+        "default": "16384",
+        "comment": "Протокольный адрес 74. Дискретные сигналы DI_0225..DI_0240. Бит 0 — DI_0225, бит 15 — DI_0240. Holding Register, чтение FC03. Начальное тестовое слово 16384."
+      },
+      {
+        "addr": 75,
+        "name": "DI_WORD_16",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_16",
+        "default": "32768",
+        "comment": "Протокольный адрес 75. Дискретные сигналы DI_0241..DI_0256. Бит 0 — DI_0241, бит 15 — DI_0256. Holding Register, чтение FC03. Начальное тестовое слово 32768."
+      },
+      {
+        "addr": 76,
+        "name": "DI_WORD_17",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_17",
+        "default": "1",
+        "comment": "Протокольный адрес 76. Дискретные сигналы DI_0257..DI_0272. Бит 0 — DI_0257, бит 15 — DI_0272. Holding Register, чтение FC03. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 77,
+        "name": "DI_WORD_18",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_18",
+        "default": "2",
+        "comment": "Протокольный адрес 77. Дискретные сигналы DI_0273..DI_0288. Бит 0 — DI_0273, бит 15 — DI_0288. Holding Register, чтение FC03. Начальное тестовое слово 2."
+      },
+      {
+        "addr": 78,
+        "name": "DI_WORD_19",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_19",
+        "default": "4",
+        "comment": "Протокольный адрес 78. Дискретные сигналы DI_0289..DI_0304. Бит 0 — DI_0289, бит 15 — DI_0304. Holding Register, чтение FC03. Начальное тестовое слово 4."
+      },
+      {
+        "addr": 79,
+        "name": "DI_WORD_20",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_20",
+        "default": "8",
+        "comment": "Протокольный адрес 79. Дискретные сигналы DI_0305..DI_0320. Бит 0 — DI_0305, бит 15 — DI_0320. Holding Register, чтение FC03. Начальное тестовое слово 8."
+      },
+      {
+        "addr": 80,
+        "name": "DI_WORD_21",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_21",
+        "default": "16",
+        "comment": "Протокольный адрес 80. Дискретные сигналы DI_0321..DI_0336. Бит 0 — DI_0321, бит 15 — DI_0336. Holding Register, чтение FC03. Начальное тестовое слово 16."
+      },
+      {
+        "addr": 81,
+        "name": "DI_WORD_22",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_22",
+        "default": "32",
+        "comment": "Протокольный адрес 81. Дискретные сигналы DI_0337..DI_0352. Бит 0 — DI_0337, бит 15 — DI_0352. Holding Register, чтение FC03. Начальное тестовое слово 32."
+      },
+      {
+        "addr": 82,
+        "name": "DI_WORD_23",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_23",
+        "default": "64",
+        "comment": "Протокольный адрес 82. Дискретные сигналы DI_0353..DI_0368. Бит 0 — DI_0353, бит 15 — DI_0368. Holding Register, чтение FC03. Начальное тестовое слово 64."
+      },
+      {
+        "addr": 83,
+        "name": "DI_WORD_24",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_24",
+        "default": "128",
+        "comment": "Протокольный адрес 83. Дискретные сигналы DI_0369..DI_0384. Бит 0 — DI_0369, бит 15 — DI_0384. Holding Register, чтение FC03. Начальное тестовое слово 128."
+      },
+      {
+        "addr": 84,
+        "name": "DI_WORD_25",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_25",
+        "default": "256",
+        "comment": "Протокольный адрес 84. Дискретные сигналы DI_0385..DI_0400. Бит 0 — DI_0385, бит 15 — DI_0400. Holding Register, чтение FC03. Начальное тестовое слово 256."
+      },
+      {
+        "addr": 85,
+        "name": "DI_WORD_26",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_26",
+        "default": "512",
+        "comment": "Протокольный адрес 85. Дискретные сигналы DI_0401..DI_0416. Бит 0 — DI_0401, бит 15 — DI_0416. Holding Register, чтение FC03. Начальное тестовое слово 512."
+      },
+      {
+        "addr": 86,
+        "name": "DI_WORD_27",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_27",
+        "default": "1024",
+        "comment": "Протокольный адрес 86. Дискретные сигналы DI_0417..DI_0432. Бит 0 — DI_0417, бит 15 — DI_0432. Holding Register, чтение FC03. Начальное тестовое слово 1024."
+      },
+      {
+        "addr": 87,
+        "name": "DI_WORD_28",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_28",
+        "default": "2048",
+        "comment": "Протокольный адрес 87. Дискретные сигналы DI_0433..DI_0448. Бит 0 — DI_0433, бит 15 — DI_0448. Holding Register, чтение FC03. Начальное тестовое слово 2048."
+      },
+      {
+        "addr": 88,
+        "name": "DI_WORD_29",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_29",
+        "default": "4096",
+        "comment": "Протокольный адрес 88. Дискретные сигналы DI_0449..DI_0464. Бит 0 — DI_0449, бит 15 — DI_0464. Holding Register, чтение FC03. Начальное тестовое слово 4096."
+      },
+      {
+        "addr": 89,
+        "name": "DI_WORD_30",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_30",
+        "default": "8192",
+        "comment": "Протокольный адрес 89. Дискретные сигналы DI_0465..DI_0480. Бит 0 — DI_0465, бит 15 — DI_0480. Holding Register, чтение FC03. Начальное тестовое слово 8192."
+      },
+      {
+        "addr": 90,
+        "name": "DI_WORD_31",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_31",
+        "default": "16384",
+        "comment": "Протокольный адрес 90. Дискретные сигналы DI_0481..DI_0496. Бит 0 — DI_0481, бит 15 — DI_0496. Holding Register, чтение FC03. Начальное тестовое слово 16384."
+      },
+      {
+        "addr": 91,
+        "name": "DI_WORD_32",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_32",
+        "default": "32768",
+        "comment": "Протокольный адрес 91. Дискретные сигналы DI_0497..DI_0512. Бит 0 — DI_0497, бит 15 — DI_0512. Holding Register, чтение FC03. Начальное тестовое слово 32768."
+      },
+      {
+        "addr": 92,
+        "name": "DI_WORD_33",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_33",
+        "default": "1",
+        "comment": "Протокольный адрес 92. Дискретные сигналы DI_0513..DI_0528. Бит 0 — DI_0513, бит 15 — DI_0528. Holding Register, чтение FC03. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 93,
+        "name": "DI_WORD_34",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_34",
+        "default": "2",
+        "comment": "Протокольный адрес 93. Дискретные сигналы DI_0529..DI_0544. Бит 0 — DI_0529, бит 15 — DI_0544. Holding Register, чтение FC03. Начальное тестовое слово 2."
+      },
+      {
+        "addr": 94,
+        "name": "DI_WORD_35",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_35",
+        "default": "4",
+        "comment": "Протокольный адрес 94. Дискретные сигналы DI_0545..DI_0560. Бит 0 — DI_0545, бит 15 — DI_0560. Holding Register, чтение FC03. Начальное тестовое слово 4."
+      },
+      {
+        "addr": 95,
+        "name": "DI_WORD_36",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_36",
+        "default": "8",
+        "comment": "Протокольный адрес 95. Дискретные сигналы DI_0561..DI_0576. Бит 0 — DI_0561, бит 15 — DI_0576. Holding Register, чтение FC03. Начальное тестовое слово 8."
+      },
+      {
+        "addr": 96,
+        "name": "DI_WORD_37",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_37",
+        "default": "16",
+        "comment": "Протокольный адрес 96. Дискретные сигналы DI_0577..DI_0592. Бит 0 — DI_0577, бит 15 — DI_0592. Holding Register, чтение FC03. Начальное тестовое слово 16."
+      },
+      {
+        "addr": 97,
+        "name": "DI_WORD_38",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_38",
+        "default": "32",
+        "comment": "Протокольный адрес 97. Дискретные сигналы DI_0593..DI_0608. Бит 0 — DI_0593, бит 15 — DI_0608. Holding Register, чтение FC03. Начальное тестовое слово 32."
+      },
+      {
+        "addr": 98,
+        "name": "DI_WORD_39",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_39",
+        "default": "64",
+        "comment": "Протокольный адрес 98. Дискретные сигналы DI_0609..DI_0624. Бит 0 — DI_0609, бит 15 — DI_0624. Holding Register, чтение FC03. Начальное тестовое слово 64."
+      },
+      {
+        "addr": 99,
+        "name": "DI_WORD_40",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_40",
+        "default": "128",
+        "comment": "Протокольный адрес 99. Дискретные сигналы DI_0625..DI_0640. Бит 0 — DI_0625, бит 15 — DI_0640. Holding Register, чтение FC03. Начальное тестовое слово 128."
+      },
+      {
+        "addr": 100,
+        "name": "DI_WORD_41",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_41",
+        "default": "256",
+        "comment": "Протокольный адрес 100. Дискретные сигналы DI_0641..DI_0656. Бит 0 — DI_0641, бит 15 — DI_0656. Holding Register, чтение FC03. Начальное тестовое слово 256."
+      },
+      {
+        "addr": 101,
+        "name": "DI_WORD_42",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_42",
+        "default": "512",
+        "comment": "Протокольный адрес 101. Дискретные сигналы DI_0657..DI_0672. Бит 0 — DI_0657, бит 15 — DI_0672. Holding Register, чтение FC03. Начальное тестовое слово 512."
+      },
+      {
+        "addr": 102,
+        "name": "DI_WORD_43",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_43",
+        "default": "1024",
+        "comment": "Протокольный адрес 102. Дискретные сигналы DI_0673..DI_0688. Бит 0 — DI_0673, бит 15 — DI_0688. Holding Register, чтение FC03. Начальное тестовое слово 1024."
+      },
+      {
+        "addr": 103,
+        "name": "DI_WORD_44",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_44",
+        "default": "2048",
+        "comment": "Протокольный адрес 103. Дискретные сигналы DI_0689..DI_0704. Бит 0 — DI_0689, бит 15 — DI_0704. Holding Register, чтение FC03. Начальное тестовое слово 2048."
+      },
+      {
+        "addr": 104,
+        "name": "DI_WORD_45",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_45",
+        "default": "4096",
+        "comment": "Протокольный адрес 104. Дискретные сигналы DI_0705..DI_0720. Бит 0 — DI_0705, бит 15 — DI_0720. Holding Register, чтение FC03. Начальное тестовое слово 4096."
+      },
+      {
+        "addr": 105,
+        "name": "DI_WORD_46",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_46",
+        "default": "8192",
+        "comment": "Протокольный адрес 105. Дискретные сигналы DI_0721..DI_0736. Бит 0 — DI_0721, бит 15 — DI_0736. Holding Register, чтение FC03. Начальное тестовое слово 8192."
+      },
+      {
+        "addr": 106,
+        "name": "DI_WORD_47",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_47",
+        "default": "16384",
+        "comment": "Протокольный адрес 106. Дискретные сигналы DI_0737..DI_0752. Бит 0 — DI_0737, бит 15 — DI_0752. Holding Register, чтение FC03. Начальное тестовое слово 16384."
+      },
+      {
+        "addr": 107,
+        "name": "DI_WORD_48",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_48",
+        "default": "32768",
+        "comment": "Протокольный адрес 107. Дискретные сигналы DI_0753..DI_0768. Бит 0 — DI_0753, бит 15 — DI_0768. Holding Register, чтение FC03. Начальное тестовое слово 32768."
+      },
+      {
+        "addr": 108,
+        "name": "DI_WORD_49",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_49",
+        "default": "1",
+        "comment": "Протокольный адрес 108. Дискретные сигналы DI_0769..DI_0784. Бит 0 — DI_0769, бит 15 — DI_0784. Holding Register, чтение FC03. Начальное тестовое слово 1."
+      },
+      {
+        "addr": 109,
+        "name": "DI_WORD_50",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_50",
+        "default": "2",
+        "comment": "Протокольный адрес 109. Дискретные сигналы DI_0785..DI_0800. Бит 0 — DI_0785, бит 15 — DI_0800. Holding Register, чтение FC03. Начальное тестовое слово 2."
+      },
+      {
+        "addr": 110,
+        "name": "DI_WORD_51",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_51",
+        "default": "4",
+        "comment": "Протокольный адрес 110. Дискретные сигналы DI_0801..DI_0816. Бит 0 — DI_0801, бит 15 — DI_0816. Holding Register, чтение FC03. Начальное тестовое слово 4."
+      },
+      {
+        "addr": 111,
+        "name": "DI_WORD_52",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_52",
+        "default": "8",
+        "comment": "Протокольный адрес 111. Дискретные сигналы DI_0817..DI_0832. Бит 0 — DI_0817, бит 15 — DI_0832. Holding Register, чтение FC03. Начальное тестовое слово 8."
+      },
+      {
+        "addr": 112,
+        "name": "DI_WORD_53",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_53",
+        "default": "16",
+        "comment": "Протокольный адрес 112. Дискретные сигналы DI_0833..DI_0848. Бит 0 — DI_0833, бит 15 — DI_0848. Holding Register, чтение FC03. Начальное тестовое слово 16."
+      },
+      {
+        "addr": 113,
+        "name": "DI_WORD_54",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_54",
+        "default": "32",
+        "comment": "Протокольный адрес 113. Дискретные сигналы DI_0849..DI_0864. Бит 0 — DI_0849, бит 15 — DI_0864. Holding Register, чтение FC03. Начальное тестовое слово 32."
+      },
+      {
+        "addr": 114,
+        "name": "DI_WORD_55",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_55",
+        "default": "64",
+        "comment": "Протокольный адрес 114. Дискретные сигналы DI_0865..DI_0880. Бит 0 — DI_0865, бит 15 — DI_0880. Holding Register, чтение FC03. Начальное тестовое слово 64."
+      },
+      {
+        "addr": 115,
+        "name": "DI_WORD_56",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_56",
+        "default": "128",
+        "comment": "Протокольный адрес 115. Дискретные сигналы DI_0881..DI_0896. Бит 0 — DI_0881, бит 15 — DI_0896. Holding Register, чтение FC03. Начальное тестовое слово 128."
+      },
+      {
+        "addr": 116,
+        "name": "DI_WORD_57",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_57",
+        "default": "256",
+        "comment": "Протокольный адрес 116. Дискретные сигналы DI_0897..DI_0912. Бит 0 — DI_0897, бит 15 — DI_0912. Holding Register, чтение FC03. Начальное тестовое слово 256."
+      },
+      {
+        "addr": 117,
+        "name": "DI_WORD_58",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_58",
+        "default": "512",
+        "comment": "Протокольный адрес 117. Дискретные сигналы DI_0913..DI_0928. Бит 0 — DI_0913, бит 15 — DI_0928. Holding Register, чтение FC03. Начальное тестовое слово 512."
+      },
+      {
+        "addr": 118,
+        "name": "DI_WORD_59",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_59",
+        "default": "1024",
+        "comment": "Протокольный адрес 118. Дискретные сигналы DI_0929..DI_0944. Бит 0 — DI_0929, бит 15 — DI_0944. Holding Register, чтение FC03. Начальное тестовое слово 1024."
+      },
+      {
+        "addr": 119,
+        "name": "DI_WORD_60",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_60",
+        "default": "2048",
+        "comment": "Протокольный адрес 119. Дискретные сигналы DI_0945..DI_0960. Бит 0 — DI_0945, бит 15 — DI_0960. Holding Register, чтение FC03. Начальное тестовое слово 2048."
+      },
+      {
+        "addr": 120,
+        "name": "DI_WORD_61",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_61",
+        "default": "4096",
+        "comment": "Протокольный адрес 120. Дискретные сигналы DI_0961..DI_0976. Бит 0 — DI_0961, бит 15 — DI_0976. Holding Register, чтение FC03. Начальное тестовое слово 4096."
+      },
+      {
+        "addr": 121,
+        "name": "DI_WORD_62",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_62",
+        "default": "8192",
+        "comment": "Протокольный адрес 121. Дискретные сигналы DI_0977..DI_0992. Бит 0 — DI_0977, бит 15 — DI_0992. Holding Register, чтение FC03. Начальное тестовое слово 8192."
+      },
+      {
+        "addr": 122,
+        "name": "DI_WORD_63",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_63",
+        "default": "16384",
+        "comment": "Протокольный адрес 122. Дискретные сигналы DI_0993..DI_1008. Бит 0 — DI_0993, бит 15 — DI_1008. Holding Register, чтение FC03. Начальное тестовое слово 16384."
+      },
+      {
+        "addr": 123,
+        "name": "DI_WORD_64",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_64",
+        "default": "32768",
+        "comment": "Протокольный адрес 123. Дискретные сигналы DI_1009..DI_1024. Бит 0 — DI_1009, бит 15 — DI_1024. Holding Register, чтение FC03. Начальное тестовое слово 32768."
+      },
+      {
+        "addr": 124,
+        "name": "DI_WORD_65",
+        "type": "BITS16",
+        "length": 1,
+        "rw": "RW",
+        "name_en": "DI_WORD_65",
+        "default": "32768",
+        "comment": "Протокольный адрес 124. Дискретные сигналы DI_1025..DI_1040. Бит 0 — DI_1025, бит 15 — DI_1040. Holding Register, чтение FC03. Начальное тестовое слово 32768."
+      }
+    ]
+  },
+  "dashboards": [
+    {
+      "format": "modbusreader.dashboard",
+      "version": 1,
+      "name": "",
+      "widgets": [],
+      "links": []
+    }
+  ],
+  "layout": {
+    "last_view": "view_slave"
+  }
+}

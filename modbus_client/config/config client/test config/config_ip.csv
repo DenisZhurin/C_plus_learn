@@ -1,0 +1,11 @@
+﻿name_device;ip;port;slave_id;;name_tag;data_type;register;bit;signum
+ModRSsim;127.0.0.1;502;1;;float(0);Float;0;;0
+;;;;;float(2);Float;2;;1
+;;;;;float(4);Float;4;;2
+;;;;;float(6);Float;6;;3
+;;;;;float(8);Float;8;;4
+;;;;;float(10);Float;10;;5
+;;;;;float(12);Float;12;;6
+;;;;;desc(2);Bool;14;0;7
+;;;;;desc(6);Bool;14;1;8
+;;;;;int(3);Int16;15;;9
